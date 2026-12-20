@@ -13,8 +13,8 @@ basic.forever(function () {
         PlanetX_Display.ledBrightness(PlanetX_Display.DigitalRJPin.J3, false)
         PlanetX_Display.ledBrightness(PlanetX_Display.DigitalRJPin.J4, true)
         if (PlanetX_Basic.soilHumidity(PlanetX_Basic.AnalogRJPin.J2) > 20) {
-            neZha.setMotorSpeed(neZha.MotorList.M1, 30)
-            neZha.setMotorSpeed(neZha.MotorList.M2, 30)
+            neZha.setMotorSpeed(neZha.MotorList.M1, -30)
+            neZha.setMotorSpeed(neZha.MotorList.M2, -30)
         }
     }
 })
