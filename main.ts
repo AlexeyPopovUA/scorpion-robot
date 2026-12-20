@@ -15,6 +15,7 @@ basic.forever(function () {
         if (PlanetX_Basic.soilHumidity(PlanetX_Basic.AnalogRJPin.J2) > 20) {
             neZha.setMotorSpeed(neZha.MotorList.M1, -30)
             neZha.setMotorSpeed(neZha.MotorList.M2, -30)
+            music.play(music.stringPlayable("G F G A - F E D ", 120), music.PlaybackMode.UntilDone)
         }
     }
 })
